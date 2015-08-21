@@ -12,6 +12,10 @@ This game will be for PC and will appear as a 2D board for each player. Audio wi
 
 ##Game Screens and Flow##
 [[images/Game Flow.jpg]]
+Game Flow Diagram
+
+[[images/Game Screens.jpg]]
+Basic Game Screens
 ##User Interface##
 The Main Menu screen shows the title of the game as well as five buttons - Play, Instructions, Options, High Scores and Quit. This is the screen that will show after the game has been opened.
 
