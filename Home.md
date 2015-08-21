@@ -10,7 +10,7 @@ Battleships
 ##Gameplay Overview##
 This game will be for PC and will appear as a 2D board for each player. Audio will include sound effects as well as quiet background music.
 
-##Game Screens and Flow##
+##Game Flow and Screens##
 [[images/Game Flow.jpg]]
 Game Flow Diagram
 
