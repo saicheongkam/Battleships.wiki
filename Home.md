@@ -11,6 +11,7 @@ Battleships
 This game will be for PC and will appear as a 2D board for each player. Audio will include sound effects as well as quiet background music.
 
 ##Game Screens and Flow##
+[[images/Game Flow.jpg]]
 ##User Interface##
 The Main Menu screen shows the title of the game as well as five buttons - Play, Instructions, Options, High Scores and Quit. This is the screen that will show after the game has been opened.
 
