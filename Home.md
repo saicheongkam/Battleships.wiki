@@ -19,6 +19,7 @@ Battleships is a two-player turn-based game. The objective is to destroy all of 
 ##Assets##
 Images:
 - Images of the grid. One for the player's ships and another for taking shots at opponent
+- Image of water on the grid
 - Images of each ship
 - Images of Red and White circles to mark Hits and Misses on the grid
 
@@ -27,3 +28,8 @@ Sounds:
 - Background music
 - Explosion sounds and water splash sounds for Hits and Misses
 - Firing sound for when shots are taken
+
+Special Effects:
+- Explosion effect
+- Water Splash effect
+- Smoke effect
