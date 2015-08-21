@@ -13,7 +13,9 @@ This game will be for PC and will appear as a 2D board for each player. Audio wi
 ##Game Screens and Flow##
 ##User Interface##
 The Main Menu screen shows the title of the game as well as five buttons - Play, Instructions, Options, High Scores and Quit. This is the screen that will show after the game has been opened.
+
 When the user clicks the Play button, they will be preparing to create a lobby. The Multiplayer Lobby shows the names of the players in the lobby and allows the lobby creator to invite another player to join. The Main Menu button is available if the player changes their mind.
+
 After a game has ended, players can submit their score which will be displayed on the High Scores page. Here, everyone can see the scores that have been submitted as well as who those scores belong to. From here, players can return to the Main Menu.
 
 ##Gameplay##
